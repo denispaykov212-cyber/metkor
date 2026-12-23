@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Zgłoś problem z autem – wycena naprawy | Metkor Kraków</title>
+<meta name="description" content="Przeciek wody do auta lub uszkodzone nadwozie? Opisz problem i dodaj zdjęcia, a przygotujemy wycenę. Kraków i okolice, 30 lat doświadczenia, 6 miesięcy gwarancji.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://metkor1.pl/zgloszenie/">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27><text y=%27.9em%27 font-size=%2790%27>💧</text></svg>">
+<style>
+:root{--bg:#f6f8fb;--card:#fff;--tx:#14213d;--mut:#55627a;--line:#dde4ee;--dk:#0b1d3a;--cta:#f59e0b;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#0e1626;--card:#16213a;--tx:#eaf0fa;--mut:#a3b0c7;--line:#2a3856;--dk:#07111f;color-scheme:dark}}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--tx);line-height:1.55;font-size:17px}
+header{background:var(--dk);color:#fff}header .w{display:flex;align-items:center;justify-content:space-between;height:60px}
+.w{max-width:560px;margin:0 auto;padding:0 20px}.logo{font-weight:800;font-size:22px;color:#fff;text-decoration:none}.logo span{color:#4cb3f5}
+.lang{display:flex;gap:4px}.lang button{background:transparent;color:#cfe0f5;border:1px solid #2e4468;border-radius:8px;padding:6px 9px;font-size:13px;font-weight:700;cursor:pointer}.lang button.on{background:#4cb3f5;color:#07111f;border-color:#4cb3f5}
+.hero{background:linear-gradient(160deg,#0b1d3a,#0b4f86);color:#fff;padding:32px 0}.hero h1{font-size:clamp(26px,6vw,34px);line-height:1.15;margin:0 0 12px}.hero p{margin:0;color:#d6e6fa}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;margin:-18px 0 20px;position:relative}
+label{display:block;font-weight:600;font-size:15px;margin:12px 0 5px}
+input,textarea{width:100%;font:inherit;padding:12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--tx)}textarea{min-height:110px;resize:vertical}
+.hp{display:none}.btn{width:100%;margin-top:18px;background:var(--cta);color:#1a1200;border:0;border-radius:12px;padding:15px;font-size:18px;font-weight:800;cursor:pointer;font-family:inherit}
+.st{margin-top:12px;font-weight:600}.m{display:flex;gap:10px;margin:0 0 20px}.m a{flex:1;text-align:center;color:#fff;text-decoration:none;font-weight:700;padding:12px;border-radius:12px}
+ul{list-style:none;padding:0;margin:0 0 30px}li{padding:6px 0 6px 28px;position:relative;color:var(--mut)}li:before{content:"✓";position:absolute;left:0;color:#16a34a;font-weight:800}
+</style>
+</head>
+<body>
+<header><div class="w"><a class="logo" href="/">MET<span>KOR</span></a><div class="lang"><button data-l="pl">PL</button><button data-l="en">EN</button><button data-l="ru">RU</button><button data-l="uk">UK</button></div></div></header>
+<div class="hero"><div class="w"><h1 data-i="h1">Zgłoś problem z autem</h1><p data-i="sub">Przeciek wody do wnętrza lub uszkodzone nadwozie? Opisz problem i dodaj zdjęcia, a przygotujemy wycenę. Kraków i okolice.</p></div></div>
+<div class="w">
+<form class="card" id="f" name="request" method="POST" enctype="multipart/form-data" data-netlify="true" netlify-honeypot="bot-field">
+<input type="hidden" name="form-name" value="request"><input class="hp" name="bot-field" tabindex="-1" autocomplete="off">
+<label data-i="l_name">Imię</label><input name="name" required autocomplete="name">
+<label data-i="l_phone">Telefon</label><input name="phone" type="tel" required autocomplete="tel">
+<label data-i="l_email">E-mail</label><input name="email" type="email" required autocomplete="email">
+<label data-i="l_msg">Opisz problem</label><textarea name="message" required></textarea>
+<label data-i="l_file">Zdjęcia lub wideo (jeśli są)</label><input name="files" type="file" accept="image/*,video/*" multiple>
+<button class="btn" type="submit" data-i="send">Wyślij zgłoszenie</button><div class="st" id="st"></div>
+</form>
+<div class="m"><a href="https://wa.me/48519484525" style="background:#25a244" target="_blank" rel="noopener">WhatsApp</a><a href="https://t.me/metkor1" style="background:#229ed9" target="_blank" rel="noopener">Telegram</a></div>
+<ul><li data-i="b1">30 lat doświadczenia</li><li data-i="b2">6 miesięcy gwarancji na wykonane prace</li><li data-i="b3">Uczciwa wycena na podstawie zdjęć</li><li data-i="b4">Wszystkie marki samochodów</li></ul>
+<p style="text-align:center;margin:0 0 30px"><a href="/" data-i="home" style="color:var(--mut)">Strona główna</a></p>
+</div>
+<script>
+const T={pl:{home:"Strona główna",h1:"Zgłoś problem z autem",sub:"Przeciek wody do wnętrza lub uszkodzone nadwozie? Opisz problem i dodaj zdjęcia, a przygotujemy wycenę. Kraków i okolice.",l_name:"Imię",l_phone:"Telefon",l_email:"E-mail",l_msg:"Opisz problem",l_file:"Zdjęcia lub wideo (jeśli są)",send:"Wyślij zgłoszenie",ok:"Dziękujemy! Zgłoszenie wysłane, wkrótce się odezwiemy.",err:"Nie udało się wysłać. Napisz do nas w komunikatorze.",b1:"30 lat doświadczenia",b2:"6 miesięcy gwarancji na wykonane prace",b3:"Uczciwa wycena na podstawie zdjęć",b4:"Wszystkie marki samochodów"},
+en:{home:"Home",h1:"Report a problem with your car",sub:"Water leaking into the car or damaged bodywork? Describe the problem and add photos, and we will prepare a quote. Kraków and surroundings.",l_name:"Name",l_phone:"Phone",l_email:"Email",l_msg:"Describe the problem",l_file:"Photos or video (if you have any)",send:"Send request",ok:"Thank you! Your request was sent, we will get back to you soon.",err:"Could not send. Please message us on a messenger.",b1:"30 years of experience",b2:"6-month warranty on completed work",b3:"Fair quote based on photos",b4:"All car brands"},
+ru:{home:"На главную",h1:"Сообщите о проблеме с авто",sub:"Течёт вода в салон или повреждён кузов? Опишите проблему и добавьте фото, а мы подготовим оценку. Краков и окрестности.",l_name:"Имя",l_phone:"Телефон",l_email:"Email",l_msg:"Опишите проблему",l_file:"Фото или видео (если есть)",send:"Отправить заявку",ok:"Спасибо! Заявка отправлена, мы скоро свяжемся с вами.",err:"Не удалось отправить. Напишите нам в мессенджер.",b1:"30 лет опыта",b2:"Гарантия 6 месяцев на выполненные работы",b3:"Честная оценка по фото",b4:"Все марки автомобилей"},
+uk:{home:"На головну",h1:"Повідомте про проблему з авто",sub:"Тече вода в салон або пошкоджено кузов? Опишіть проблему та додайте фото, а ми підготуємо оцінку. Краків і околиці.",l_name:"Ім’я",l_phone:"Телефон",l_email:"Email",l_msg:"Опишіть проблему",l_file:"Фото або відео (якщо є)",send:"Надіслати заявку",ok:"Дякуємо! Заявку надіслано, ми скоро зв’яжемося з вами.",err:"Не вдалося надіслати. Напишіть нам у месенджер.",b1:"30 років досвіду",b2:"Гарантія 6 місяців на виконані роботи",b3:"Чесна оцінка за фото",b4:"Усі марки автомобілів"}};
+let L="pl";
+function setLang(l){L=l;document.documentElement.lang=l;document.querySelectorAll("[data-i]").forEach(e=>e.textContent=T[l][e.dataset.i]);document.querySelectorAll(".lang button").forEach(b=>b.classList.toggle("on",b.dataset.l===l));try{localStorage.setItem("lang",l)}catch(e){}}
+document.querySelectorAll(".lang button").forEach(b=>b.onclick=()=>setLang(b.dataset.l));
+let s=null;try{s=localStorage.getItem("lang")}catch(e){}
+if(!s){const n=(navigator.language||"pl").slice(0,2);s=T[n]?n:"pl"}
+setLang(s);
+const f=document.getElementById("f"),st=document.getElementById("st");
+f.onsubmit=async e=>{e.preventDefault();st.textContent="…";
+try{const r=await fetch("/",{method:"POST",body:new FormData(f)});if(!r.ok)throw 0;st.textContent=T[L].ok;f.reset()}
+catch(x){st.textContent=T[L].err}};
+</script>
+</body>
+</html>
