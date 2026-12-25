@@ -2,6 +2,7 @@
 <html lang="pl">
 <head>
 <meta charset="utf-8">
+<script src="/consent.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Zgłoś problem z autem – wycena naprawy | Metkor Kraków</title>
 <meta name="description" content="Przeciek wody do auta lub uszkodzone nadwozie? Opisz problem i dodaj zdjęcia, a przygotujemy wycenę. Kraków i okolice, 30 lat doświadczenia, 6 miesięcy gwarancji.">
@@ -54,7 +55,7 @@ if(!s){const n=(navigator.language||"pl").slice(0,2);s=T[n]?n:"pl"}
 setLang(s);
 const f=document.getElementById("f"),st=document.getElementById("st");
 f.onsubmit=async e=>{e.preventDefault();st.textContent="…";
-try{const r=await fetch("/",{method:"POST",body:new FormData(f)});if(!r.ok)throw 0;st.textContent=T[L].ok;f.reset()}
+try{const r=await fetch("/",{method:"POST",body:new FormData(f)});if(!r.ok)throw 0;st.textContent=T[L].ok;f.reset();window.metkorTrack&&metkorTrack("generate_lead")}
 catch(x){st.textContent=T[L].err}};
 </script>
 </body>
