@@ -16,7 +16,8 @@ ru:{t:"Мы используем cookie для статистики и рекл�
 uk:{t:"Ми використовуємо cookie для статистики та реклами, щоб розуміти, які оголошення приводять заявки. Ви можете погодитися або відмовитися.",y:"Приймаю",n:"Відхилити",c:"Cookie"}};
 function lang(){var l=document.documentElement.lang||"pl";return TX[l]?l:"pl"}
 var box,btn;
-function render(){if(!box)return;var x=TX[lang()];box.querySelector("p").textContent=x.t;box.querySelector(".y").textContent=x.y;box.querySelector(".n").textContent=x.n;if(btn)btn.textContent=x.c}
+var PL={pl:"Polityka prywatności",en:"Privacy policy",ru:"Политика конфиденциальности",uk:"Політика конфіденційності"};
+function render(){if(!box)return;var x=TX[lang()];var p=box.querySelector("p");p.innerHTML="";p.appendChild(document.createTextNode(x.t+" "));var a=document.createElement("a");a.href="/polityka-prywatnosci/";a.textContent=PL[lang()];a.style.color="#9ecbff";p.appendChild(a);box.querySelector(".y").textContent=x.y;box.querySelector(".n").textContent=x.n;if(btn)btn.textContent=x.c}
 function show(){if(box)return;box=document.createElement("div");box.setAttribute("role","dialog");box.setAttribute("aria-label","Cookies");
 box.style.cssText="position:fixed;left:12px;right:12px;bottom:12px;z-index:2147483000;background:#111;color:#fff;border-radius:12px;padding:14px 16px;box-shadow:0 6px 24px rgba(0,0,0,.35);font:14px/1.4 system-ui,sans-serif;display:flex;gap:12px;align-items:center;flex-wrap:wrap;max-width:760px;margin:auto";
 box.innerHTML='<p style="margin:0;flex:1 1 280px"></p><div style="display:flex;gap:8px"><button class="n" style="padding:10px 16px;border-radius:8px;border:1px solid #888;background:transparent;color:#fff;font:inherit;cursor:pointer"></button><button class="y" style="padding:10px 16px;border-radius:8px;border:0;background:#25a244;color:#fff;font:inherit;cursor:pointer"></button></div>';
