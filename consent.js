@@ -5,6 +5,7 @@ function gtag(){dataLayer.push(arguments)}
 gtag("consent","default",{ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied",analytics_storage:"denied",wait_for_update:500});
 gtag("set","ads_data_redaction",true);
 (function(w,d,s,l,i){w[l].push({"gtm.start":new Date().getTime(),event:"gtm.js"});var f=d.getElementsByTagName(s)[0],j=d.createElement(s);j.async=true;j.src="https://www.googletagmanager.com/gtm.js?id="+i;f.parentNode.insertBefore(j,f)})(window,document,"script","dataLayer",GTM);
+gtag("js",new Date());
 function get(){try{return localStorage.getItem(KEY)}catch(e){return null}}
 function set(v){try{localStorage.setItem(KEY,v)}catch(e){}}
 function apply(v){var s=v==="yes"?"granted":"denied";gtag("consent","update",{ad_storage:s,ad_user_data:s,ad_personalization:s,analytics_storage:s})}
@@ -33,9 +34,9 @@ btn.style.cssText="position:fixed;left:8px;bottom:8px;z-index:2147482000;backgro
 btn.onclick=function(){show()};document.body.appendChild(btn);render();
 new MutationObserver(render).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});
 document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href]");if(!a)return;var h=a.href||"";
-if(h.indexOf("wa.me")>-1)dataLayer.push({event:"whatsapp_click"});
-else if(h.indexOf("t.me")>-1)dataLayer.push({event:"telegram_click"});
-else if(h.indexOf("tel:")===0)dataLayer.push({event:"phone_click"})});
+if(h.indexOf("wa.me")>-1)gtag("event","whatsapp_click");
+else if(h.indexOf("t.me")>-1)gtag("event","telegram_click");
+else if(h.indexOf("tel:")===0)gtag("event","phone_click")});
 });
-window.metkorTrack=function(n){dataLayer.push({event:n})};
+window.metkorTrack=function(n){gtag("event",n);if(n==="generate_lead")gtag("event","conversion",{send_to:"AW-18653332933/yjboCNygy9QdEMWLzb5F"})};
 })();
