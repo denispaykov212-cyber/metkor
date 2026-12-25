@@ -2,6 +2,7 @@
 <html lang="pl">
 <head>
 <meta charset="utf-8">
+<script src="/consent.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Usuwanie wody z samochodu, przecieki i naprawy blacharskie – Kraków | Metkor</title>
 <meta name="description" content="Woda w samochodzie? Jak usunąć wodę z wnętrza auta i znaleźć przeciek: Metkor w Krakowie usuwa przecieki wody do wnętrza samochodu: mokra podłoga, zaparowane szyby, zalany bagażnik. Naprawy blacharskie. 30 lat doświadczenia, 6 miesięcy gwarancji.">
@@ -150,7 +151,7 @@ document.querySelectorAll(".open").forEach(b=>b.onclick=()=>{st.textContent="";d
 document.getElementById("cl").onclick=()=>d.close();
 d.addEventListener("click",e=>{if(e.target===d)d.close()});
 f.onsubmit=async e=>{e.preventDefault();st.textContent="…";
-try{const r=await fetch("/",{method:"POST",body:new FormData(f)});if(!r.ok)throw 0;st.textContent=T[L].ok;f.reset()}
+try{const r=await fetch("/",{method:"POST",body:new FormData(f)});if(!r.ok)throw 0;st.textContent=T[L].ok;f.reset();window.metkorTrack&&metkorTrack("generate_lead")}
 catch(x){st.textContent=T[L].err}};
 
 const rvd=document.getElementById("rvd"),rvf=document.getElementById("rvf"),rvs=document.getElementById("rvs");
@@ -161,7 +162,7 @@ function shrink(file){return new Promise((ok,no)=>{const i=new Image();i.onload=
 rvf.onsubmit=async e=>{e.preventDefault();rvs.textContent="…";
 try{const f=new FormData(rvf),file=f.get("photo");let photo="";if(file&&file.size)photo=await shrink(file);
 const r=await fetch("/.netlify/functions/review-submit",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({name:f.get("name"),rating:+f.get("rating"),text:f.get("text"),web:f.get("web"),photo})});
-if(!r.ok)throw 0;rvs.textContent=T[L].rv_ok;rvf.reset()}catch(x){rvs.textContent=T[L].rv_err}};
+if(!r.ok)throw 0;rvs.textContent=T[L].rv_ok;rvf.reset();window.metkorTrack&&metkorTrack("review_submit")}catch(x){rvs.textContent=T[L].rv_err}};
 fetch("/.netlify/functions/review-list").then(r=>r.json()).then(a=>{const box=document.getElementById("rvl");
 a.forEach(v=>{const c=document.createElement("div");c.className="c";
 const s=document.createElement("div");s.textContent="★".repeat(v.rating)+"☆".repeat(5-v.rating);s.style.color="#f59e0b";
